@@ -1,0 +1,12 @@
+# Create .gitignore
+@"
+__pycache__/
+*.pyc
+outputs/
+*.log
+.DS_Store
+venv/
+env/
+.vscode/
+.idea/
+"@ | Out-File -FilePath .gitignore -Encoding utf8
